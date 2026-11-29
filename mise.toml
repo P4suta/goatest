@@ -3,7 +3,7 @@
 
 [tools]
 go = "1.27.4"
-goreleaser = "2.20.2"
+goreleaser = "2.20.3"
 actionlint = "1.7.12"
 taplo = "0.10.0"
 golangci-lint = "2.15.0"
