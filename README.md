@@ -1,6 +1,6 @@
 # Goatest
 
-Goatest maintenance has ended, and its successor mjul is in development.
+Goatest maintenance has ended, and its successor mjul is in development at https://github.com/P4suta/mjul.
 
 ## Installation
 

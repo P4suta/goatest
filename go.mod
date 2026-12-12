@@ -1,4 +1,5 @@
-// Deprecated: Goatest maintenance has ended, and its successor github.com/P4suta/mjul is in development.
+// Deprecated: Goatest maintenance has ended.
+// Its successor, mjul, is in development at https://github.com/P4suta/mjul.
 module github.com/P4suta/goatest
 
 go 1.26.0
