@@ -1,6 +1,6 @@
 # Goatest
 
-A scope-aware assurance runner for Go tests, fuzzing, mutation testing, and durable reports.
+Goatest maintenance has ended, and its successor mjul is in development.
 
 ## Installation
 
@@ -25,9 +25,4 @@ goatest plan ./...
 
 ## License
 
-Licensed under either license:
-
-- [Apache License, Version 2.0](LICENSE-APACHE)
-- [Massachusetts Institute of Technology (MIT) license](LICENSE-MIT)
-
-Contributions use both licenses unless you state other terms.
+Licensed under the [Apache License, Version 2.0](LICENSE-APACHE) or the [Massachusetts Institute of Technology (MIT) license](LICENSE-MIT), at your option.

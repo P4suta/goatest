@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: MIT OR Apache-2.0
 
 name = "goatest"
-summary = "A scope-aware assurance runner for Go tests, fuzzing, mutation testing, and durable reports"
+summary = "Goatest maintenance has ended, and its successor mjul is in development"
 install = """
 git clone https://github.com/P4suta/goatest.git
 cd goatest
